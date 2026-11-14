@@ -3,7 +3,7 @@ This is a design-level study. It is not tested in a real EHR or with a real paye
 
 ![As-is swimlane: manual prior authorization for an outpatient MRI](02-as-is/as-is-swimlane.png)
 
-**Status:** In progress. The scope, as-is process, pain points, baseline KPIs, and to-be swimlane are done. The to-be KPI targets, requirements, and FHIR data mapping are next.
+**Status:** In progress. FHIR data mapping is pending a final review.
 
 **Author:** Surapa Yi
 
