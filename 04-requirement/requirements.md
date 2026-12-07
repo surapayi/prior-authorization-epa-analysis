@@ -1,7 +1,7 @@
 # Requirements
 
 **Project:** Streamlining Prior Authorization (outpatient MRI order, automated ePA with HL7 Da Vinci)
-**Status:** Draft
+**Status:** Done
 
 This page lists what the to-be process needs to do. Each requirement points back to the pain point it fixes (PP-xx) and the stakeholder it serves (SH-xx).
 
