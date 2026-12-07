@@ -1,7 +1,7 @@
 # Stakeholders
 
 **Project:** Streamlining Prior Authorization (outpatient MRI order, automated ePA with HL7 Da Vinci)
-**Status:** Draft
+**Status:** Done
 
 This page lists who is involved in the PA process, what each group needs, and where they appear in the swimlane. Stakeholder IDs (SH-xx) are used in the requirements and user stories.
 
