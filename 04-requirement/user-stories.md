@@ -1,7 +1,7 @@
 # User Stories
 
 **Project:** Streamlining Prior Authorization (outpatient MRI order, automated ePA with HL7 Da Vinci)
-**Status:** Draft
+**Status:** Done
 
 Each story describes what one person needs from the to-be process and why. Acceptance criteria say how to check that the story is done. Each story points to the requirements (FR-xx), pain points (PP-xx), and stakeholder (SH-xx) it relates to.
 
