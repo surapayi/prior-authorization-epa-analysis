@@ -1,7 +1,7 @@
 # Traceability
 
 **Project:** Streamlining Prior Authorization (outpatient MRI order, automated ePA with HL7 Da Vinci)
-**Status:** Draft
+**Status:** Done
 
 This page connects each pain point to the requirements, user stories, and KPI that relate to it. It shows why each requirement exists and which number it is meant to move.
 
